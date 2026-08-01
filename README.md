@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hello, I'm Rowan Sheehan
+<a href="https://linkedin.com/in/rowan-sheehan-983775227"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-<!--
-**RoRoCyber/RoRoCyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a cybersecurity practitioner in the SANS ACS Program. 
 
-Here are some ideas to get you started:
+## Objective
+Having worked across a broad expanse of different roles within IT, I've frequently worked overlapping or adjacent to the field of cybersecurity. I am excited that I have learned my calling of cyber defense, particularly interested in the fields of cybercrime, DFIR, and Threat Hunter.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most of my projects have been work-specific, so I'm now expanding out to personal projects. This is heavily a work in progress.
+
+
+## Certifications
+<div>
+
+GIAC Advisory Board  |  GCIH  |  GFACT  |  GSEC  | (In-progress: GCFA)
+
+  <a href="https://www.credly.com/badges/008e8dad-5420-49b1-910c-67059443976b/public_url"><img src="https://images.credly.com/size/110x110/images/efd77bd2-ab34-4323-b427-47b3e7136029/image.png" /></a>
+  <a href="https://www.credly.com/badges/4cc34a21-d11a-4ed5-82d7-63c0427c5252/public_url"><img src="https://images.credly.com/size/110x110/images/c3e2745b-2f30-4e6b-9290-f7557a705181/image.png" /></a>
+  <a href="https://www.credly.com/badges/6ca6f823-a915-4361-b1ab-0b9d95bfa9d8/public_url"><img src="https://images.credly.com/size/110x110/images/2d9b3293-9295-4ac3-a326-1bb7013225a4/image.png" /></a>
+  <a href="https://www.credly.com/badges/d21eddc2-e0a4-4a6e-9269-856b464bd6fa/public_url"><img src="https://images.credly.com/size/110x110/images/8e6bde54-8a33-4ec0-9d70-90fcde581bcf/image.png" /></a>
