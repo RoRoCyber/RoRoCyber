@@ -1,12 +1,14 @@
 # Hello, I'm Rowan Sheehan
 <a href="https://linkedin.com/in/rowan-sheehan-983775227"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-I am a cybersecurity practitioner who has completed the SANS ACS Program. 
+I am a cybersecurity practitioner and graduate of the SANS Applied Cybersecurity Certificate (ACS) program, with a particular interest in cyber defense, DFIR, and threat hunting.
 
-## Objective
-Having worked across a broad expanse of different roles within IT, I've frequently worked overlapping or adjacent to the field of cybersecurity. I am excited that I have learned my calling of cyber defense, particularly interested in the fields of cybercrime, DFIR, and Threat Hunter.
+## About Me
+Throughout my career in IT, I have collaborated with cybersecurity teams, conducted independent investigations, and developed custom security tooling. I am now looking to transition into a dedicated cybersecurity role.
 
-Most of my projects have been work-specific, so I'm now expanding out to personal projects. This is heavily a work in progress.
+As most of my previous cybersecurity projects have been work-specific, this portfolio serves to document my independent projects, demonstrate my technical capabilities, and showcase my continued professional development.
+
+This portfolio is an ongoing work in progress.
 
 
 ## Certifications
