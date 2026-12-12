@@ -13,7 +13,8 @@ This portfolio is an ongoing work in progress.
 ## Skills
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
-| SIEM Implementation and Log Analysis          | 
+| SIEM Implementation and Log Analysis          | <a href="https://github.com/RoRoCyber/Sentinel_vs_Splunk">Sentinel Vs Splunk</a>|
+| Security Automation and Tooling               | In Progress |
 
 ## Tools
 ### SIEM
